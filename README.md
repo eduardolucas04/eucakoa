@@ -2,6 +2,16 @@
 
 **Documentação oficial do site EucaKoa**
 
+## 👥 Equipe do Projeto
+
+| Nome do aluno | Matrícula |
+|---|---|
+| Eduardo Lucas Dias da Silva | 01530885 |
+| Emmanuel Matheus Dias da Silva Freitas | 01893101 |
+| Gilberto José de Oliveira Neto | 01887182 |
+| Guilherme Marques Pereira da Silva | 01893731 |
+| Higor da Silva Dantas | 01909267 |
+
 ## 🌐 Acessar o EucaKoa
 
 O projeto está disponível online:
