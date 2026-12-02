@@ -18,8 +18,8 @@ O projeto está disponível online:
 
 [**Acessar o site EucaKoa**](https://eucakoa.lovable.app/)
 
-## 📄 Documentação do projeto
+## 📄 Documentação completa do projeto
 
-O documento completo do projeto está disponível abaixo:
+Para consultar a documentação completa do EucaKoa, acesse o PDF abaixo:
 
-[**EucaKoa — Documento README (PDF)**](https://github.com/eduardolucas04/eucakoa/blob/main/EucaKoa-Documento-README.pdf)
+[**EucaKoa — Documento README (PDF)**](https://github.com/eduardolucas04/eucakoa/blob/main/EucaKoa-Documento-README.pdf.pdf)
